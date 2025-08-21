@@ -1,0 +1,56 @@
+/* Google検索結果を中央寄せ */
+
+/* メインコンテナの最大幅設定と中央寄せ */
+#main {
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: 0 20px !important;
+}
+
+/* 検索結果のコンテナ */
+#center_col {
+  max-width: 800px !important;
+  min-width: 800px !important;
+  margin: 0 auto !important;
+  float: none !important;
+}
+
+/* サイドバー（知識パネル）の位置調整 */
+#rhs {
+  position: absolute !important;
+  right: calc(50% - 600px) !important;
+  margin-right: 0 !important;
+}
+
+/* 検索バーの中央寄せ */
+.srp {
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+
+/* 検索フォームヘッダーの中央寄せ */
+#searchform {
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+
+/* トップバーの中央寄せ */
+.GLcBOb {
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+
+/* 画面幅が狭い場合の調整 */
+@media (max-width: 1400px) {
+  #rhs {
+    position: relative !important;
+    right: auto !important;
+    margin: 20px auto !important;
+    max-width: 800px !important;
+  }
+}
+
+/* 検索結果の左パディング調整 */
+.hlcw0c {
+  margin-left: 0 !important;
+}
